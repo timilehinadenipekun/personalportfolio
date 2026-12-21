@@ -1,6 +1,4 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-
 :root {
   color-scheme: light;
   --bg: #fffdfa;
@@ -237,3 +235,81 @@ dialog .dialog-subtitle {color:var(--accent);font-weight:700}
   .certifications li {flex-direction:column;gap:3px}
 }
 @media(prefers-reduced-motion:reduce) {html{scroll-behavior:auto}*,*::after,*::before{transition:none!important;animation:none!important}}
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+}
+
+.community-card,
+.community-card:nth-child(2n),
+.community-card:nth-child(2n+1) {
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.community-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: transparent;
+    border-radius: 8px;
+    margin-bottom: 22px;
+}
+
+.community-card .community-category {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.community-card h3 {
+    font-size: 24px;
+    letter-spacing: -0.035em;
+    margin-bottom: 12px;
+}
+
+.community-card p:not(.community-category) {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 800px) {
+    .community-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+.community-card img[src$="student-leadership.jpg"] {
+    object-fit: cover;
+    object-position: center 15%;
+}
+body,
+h1,
+h2,
+h3 {
+    font-family: system-ui, -apple-system,
+                 BlinkMacSystemFont, sans-serif;
+    letter-spacing: 0 !important;
+}
+
+.hero h1 {
+    font-weight: 700;
+}
+
+.section h2,
+.section h3 {
+    font-weight: 600;
+}
+
+.terminal-window {
+    font-family: "SF Mono", Menlo, Monaco, monospace;
+}
+
